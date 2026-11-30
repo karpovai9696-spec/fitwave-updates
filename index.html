@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0B0D">
+  <title>FitWave · обновления</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: radial-gradient(900px 500px at 80% -10%, #e11d2e22, transparent 60%), #0b0b0d;
+      color: #f2f2f4; font: 16px/1.5 Inter, "Segoe UI", system-ui, sans-serif;
+    }
+    main { width: min(560px, calc(100% - 32px)); padding: 28px; border: 1px solid #2a2a2e; border-radius: 20px; background: #141416; }
+    h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -.02em; }
+    p { margin: 0 0 18px; color: #9a9aa0; }
+    .version { color: #e11d2e; font-weight: 700; }
+    a.button {
+      display: flex; min-height: 48px; align-items: center; justify-content: center;
+      border-radius: 999px; background: linear-gradient(90deg, #f80000, #830000);
+      color: #fff; font-weight: 600; text-decoration: none;
+    }
+    small { display: block; margin-top: 14px; color: #66666e; word-break: break-all; }
+    code { color: #9a9aa0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>FitWave</h1>
+    <p>Точка обновлений Android-приложения. Здесь только APK и версия — без панели, аккаунтов и медицинских данных.</p>
+    <p>Актуальная версия: <span class="version" id="version">3.1-unified</span></p>
+    <a class="button" id="download" href="FitWave-3.1-unified.apk">Скачать APK</a>
+    <small id="meta">SHA-256: 8b3a71667c33a6e354b0af85e12c97a6796bc5697352b1d79bf8842a3d2972d1</small>
+    <small>Для проверки обновлений приложение читает <code>updates.json</code>. Установка — вручную, как обычный APK.</small>
+  </main>
+</body>
+</html>
