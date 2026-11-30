@@ -1,8 +1,8 @@
 {
+  "sha256": "faad4c77f84edb24ae2e526661be685c81eca5864047e195ff42df245c348a1a",
   "ok": true,
-  "version": "3.9-unified",
-  "size": 413239,
-  "url": "https://karpovai9696-spec.github.io/fitwave-updates/FitWave-3.9-unified.apk",
-  "versionCode": 39,
-  "sha256": "f4cb5f1124596e24d4ef4662080850b56ff532c34adc24a72dbd654b2a70b023"
+  "versionCode": 40,
+  "version": "4.0-unified",
+  "size": 415879,
+  "url": "https://karpovai9696-spec.github.io/fitwave-updates/FitWave-4.0-unified.apk"
 }

@@ -1,8 +1,8 @@
 {
+  "sha256": "cdecd0b1801de9034e64cd1fd59b7e80b58b6e8f96b2931b81528894ee487f5b",
   "ok": true,
-  "version": "3.9-unified-ira",
-  "size": 413239,
-  "url": "https://karpovai9696-spec.github.io/fitwave-updates/FitWave-3.9-ira.apk",
-  "versionCode": 39,
-  "sha256": "a9338e88d46021fca4afaf550ddb8f432fcb7530edcba0219b2601b47d8d8f66"
+  "versionCode": 40,
+  "version": "4.0-unified-ira",
+  "size": 415879,
+  "url": "https://karpovai9696-spec.github.io/fitwave-updates/FitWave-4.0-ira.apk"
 }
