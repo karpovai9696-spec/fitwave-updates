@@ -17,12 +17,15 @@
     h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -.02em; }
     p { margin: 0 0 18px; color: #9a9aa0; }
     .version { color: #e11d2e; font-weight: 700; }
+    .variant { margin-top: 14px; padding-top: 14px; border-top: 1px solid #2a2a2e; }
+    .variant strong { display: block; margin-bottom: 8px; }
     a.button {
       display: flex; min-height: 48px; align-items: center; justify-content: center;
       border-radius: 999px; background: linear-gradient(90deg, #f80000, #830000);
       color: #fff; font-weight: 600; text-decoration: none;
     }
-    small { display: block; margin-top: 14px; color: #66666e; word-break: break-all; }
+    .ira a.button { background: linear-gradient(90deg, #ff8ac4, #7d5cff); }
+    small { display: block; margin-top: 10px; color: #66666e; word-break: break-all; }
     code { color: #9a9aa0; }
   </style>
 </head>
@@ -30,10 +33,21 @@
   <main>
     <h1>FitWave</h1>
     <p>Точка обновлений Android-приложения. Здесь только APK и версия — без панели, аккаунтов и медицинских данных.</p>
-    <p>Актуальная версия: <span class="version" id="version">3.1-unified</span></p>
-    <a class="button" id="download" href="FitWave-3.1-unified.apk">Скачать APK</a>
-    <small id="meta">SHA-256: 8b3a71667c33a6e354b0af85e12c97a6796bc5697352b1d79bf8842a3d2972d1</small>
-    <small>Для проверки обновлений приложение читает <code>updates.json</code>. Установка — вручную, как обычный APK.</small>
+    <p>Актуальная версия: <span class="version">3.2-unified</span></p>
+
+    <div class="variant">
+      <strong>FitWave · Михаил</strong>
+      <a class="button" href="FitWave-3.2-unified.apk">Скачать APK 3.2</a>
+      <small>SHA-256: 9cbec1fef4668cc5ee9073a5428859debd4cd8e31b24eb3cdf2d2d94045d1eb3</small>
+    </div>
+
+    <div class="variant ira">
+      <strong>FitWave · Ира</strong>
+      <a class="button" href="FitWave-3.2-ira.apk">Скачать APK 3.2 для Иры</a>
+      <small>SHA-256: c9f623663f0e784dc8c04280c643b40e793cfe3fcaf1584c0b806d6935fbc54c</small>
+    </div>
+
+    <small>Приложение само читает <code>updates.json</code> или <code>updates-ira.json</code>. Установка — как обычный APK; данные и тема сохраняются.</small>
   </main>
 </body>
 </html>
