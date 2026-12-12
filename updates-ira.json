@@ -1,8 +1,8 @@
 {
-  "sha256": "49a8b7ce9981f1e7238e04625bffd3ec33ef14d5cb52a703ddf449a102e72c59",
   "ok": true,
-  "versionCode": 150,
-  "version": "5.10-polish-ira",
-  "size": 949699,
-  "url": "https://karpovai9696-spec.github.io/fitwave-updates/FitWave-5.10-ira.apk"
+  "url": "https://karpovai9696-spec.github.io/fitwave-updates/FitWave-5.11-ira.apk",
+  "versionCode": 151,
+  "sha256": "22f4253581932c59bd191faa1cd20b1eec667c4fdcf502c67ffcee8718149f13",
+  "version": "5.11-polish-ira",
+  "size": 954011
 }

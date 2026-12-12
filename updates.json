@@ -1,8 +1,8 @@
 {
-  "sha256": "3e82b67cd24c96ffc65be4b72f33406ab9ce9f52b333e439b32c65c701d98822",
   "ok": true,
-  "versionCode": 150,
-  "version": "5.10-polish",
-  "size": 949703,
-  "url": "https://karpovai9696-spec.github.io/fitwave-updates/FitWave-5.10-unified.apk"
+  "url": "https://karpovai9696-spec.github.io/fitwave-updates/FitWave-5.11-unified.apk",
+  "versionCode": 151,
+  "sha256": "ea14df89f3197f53e4e9629623a06365087ab4e13548ce187f0b3a2ad49d5e02",
+  "version": "5.11-polish",
+  "size": 954015
 }
